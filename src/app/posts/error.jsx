@@ -3,9 +3,7 @@
 import { useEffect } from "react";
 
 export default function Error({ error, reset }) {
-  useEffect(() => {
-    console.error("Posts page error:", error);
-  }, [error]);
+  useEffect(() => {}, [error]);
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-gray-100 p-4">
